@@ -1,0 +1,501 @@
+record_date,decision_date,description,is_house_extension,is_loft_conversion,is_house_cosmetic,is_driveway_kerb,is_solar_panel,is_tree_removal,is_ev,is_building_conversion
+2025-05-30,2023-05-09,"erection of a single storey extension with flat roof to rear and single storey infill extension to front of dwelling, pv installation to pitched roof and new access and parking (part-retrospective)",True,False,False,True,True,False,False,False
+2025-05-30,2023-10-04,"amended plans: demolition of the central library building and creation of public realm including hard and soft landscape scheme with trees, planting, and street furniture.",False,False,False,False,False,False,False,False
+2025-05-30,2023-03-06,listed building consent for 3 replacement doors to property with fanlight and 2 side panels,False,False,False,False,False,False,False,False
+2025-05-30,2023-03-03,"display of 1 externally illuminated fascia sign, 1 internally illuminated wall mounted logo, 2 internally illuminated projecting signs, 3 internally illuminated atm machine tablets & manifestation lines to glazing to replace existing signs",False,False,False,False,False,False,False,False
+2025-05-30,2023-02-20,erection of a single storey rear extension to dwelling.,True,False,False,False,False,False,False,False
+2025-05-30,2023-02-06,erection of a single storey extension to rear of garage to create a granny flat bedroom and ensuite in rear half of garage.,True,False,False,False,False,False,False,False
+2025-05-30,2023-03-21,erection of a single-storey rear extension including demolition of existing extension and erection of a two-storey side extension with partial canopy to front elevation.,True,False,False,False,False,False,False,False
+2025-05-30,2023-03-02,erection of front porch extension and rear two storey pitched roof extension following the removal of the existing conservatory (being resubmission of application 22/02295/ful),True,False,False,False,False,False,False,False
+2025-05-30,2023-07-06,erection of double storey side extension with internal reconfiguration to create additional bedroom and bathroom following demolition of single garage and utility,True,False,False,False,False,False,False,False
+2025-06-21,2024-11-22,"conversion of a disused barn to form a new dwelling, including extensions and external alterations to facilitate the conversion",True,False,True,False,False,False,False,True
+2025-05-30,2023-02-21,demolition of existing bungalow and construction of new detached dormer bungalow with integral garage and proposed new site access,False,True,False,False,False,False,False,False
+2025-05-30,2023-02-20,erection of a ground floor extension to the rear/side.,True,False,False,False,False,False,False,False
+2025-05-30,2023-04-28,"change of use of first floor of unit 26 (former debenhams unit) of the frenchgate shopping centre to sui generis (cinema) (without compliance to conditions 2 (plans) and 5 (use), of planning application 21/03134/fulm granted on 10.01.2022, relating to increasing the approved number of cinema screens from 5 to 6)",False,False,False,False,False,False,False,True
+2025-05-30,2023-04-12,erection of single storey rear extension as well as internal alterations to provide improved facilities both for staff and patients (being resubmission of application 22/00199/ful refused on 14.7.22 which sought to create 2 additional surgeries),True,False,True,False,False,False,False,False
+2025-05-30,2023-03-16,erection of ground floor and basement extension to rear,True,False,False,False,False,False,False,False
+2025-05-30,2023-02-28,erection of a detached dwelling,False,False,False,False,False,False,False,False
+2025-05-30,2023-04-14,amended: erection of a summer house and store following the demolition of existing barn and garage to include installation of heating ventilation air conditioning (hvac) unit and repositioning of store building and erection of wall (being resubmission of planning application 22/02017/ful),False,False,False,False,False,False,False,False
+2025-05-30,2023-03-24,"consent to crown clean to remove some dead wood and dysfunctional, smaller limbs and crown lift to approximately 3m above ground level one willow tree. the tree is subject to t35 of doncaster borough council tree preservation order (no.301) 2009 tickhill lindrick.",False,False,False,False,False,False,False,False
+2025-06-21,2024-02-29,erection of detached dwelling and garage (retrospective),False,False,False,False,False,False,False,False
+2025-05-30,2023-06-19,consent to remove 4 minor lateral branches from one sycamore tree (t1) and stub on one lime tree (t2). the branches are highlighted on annotated pictures. the tree is subject to g8 of doncaster borough council tree preservation order (no.207) 1999 sprotbrough village.,False,False,False,False,False,False,False,False
+2025-05-30,2023-03-22,proposed change of use from dwelling (c3) to children's care home (c2),False,False,False,False,False,False,False,True
+2025-05-30,2023-02-21,erection of extension from the front of the existing garage connecting to the house.,True,False,False,False,False,False,False,False
+2025-05-30,2023-08-08,erection of replacement utility blocks for each of the pitch sites following demolition of existing utility blocks and the addition of 1 additional pitch (amended fra),False,False,False,False,False,False,False,False
+2025-05-30,2023-03-24,erection of ground floor rear extension,True,False,False,False,False,False,False,False
+2025-05-30,2023-03-24,erection of annex extension to existing garage (retrospective),True,False,False,False,False,False,False,False
+2025-05-30,2023-03-07,"erection of a single storey rear extension, which has been designed with a flat roof and a roof light to create a kitchen area/utility/wc, following the demolition of the existing rear conservatory.",True,False,False,False,False,False,False,False
+2025-05-30,2023-03-24,"continued use as hmo with part 3, with class v rights (schedule 2, part 3 of the gpdo 2015, as amended) to use the rear building as serviced accommodation (use class c1) with associated external works",False,False,False,False,False,False,False,False
+2025-05-30,2023-01-26,listed building consent for removal of atm,False,False,False,False,False,False,False,False
+2025-05-30,2023-03-24,erection of single storey extension to side and rear,True,False,False,False,False,False,False,False
+2025-05-30,2023-03-27,window refurbishment and replacement of existing primary timber frames with upvc.,False,False,True,False,True,False,False,False
+2025-05-30,2023-03-28,replacement of existing timber frames and upvc frames with new white upvc window frames.,False,False,False,False,True,False,False,False
+2025-05-30,2023-03-06,erection of extension and alterations to rear of existing dwelling and existing detached garage.,True,False,True,False,False,False,False,False
+2025-05-30,2023-02-27,erection of a two storey rear extension and a single storey side extension to the dwelling.,True,False,False,False,False,False,False,False
+2025-05-30,2023-03-07,render to front and rear elevations and garage front,False,False,True,False,False,False,False,False
+2025-05-30,2023-07-11,erection of a single storey extension with pitched roof to rear of property,True,False,False,False,False,False,False,False
+2025-05-30,2023-03-16,erection of ground floor rear extension and supported first floor extension with carport below following demolition of existing conservatory.,True,False,False,False,False,False,False,False
+2025-05-30,2023-03-14,erection of ground floor and first floor side extension and single storey rear/side extension following demolition of existing conservatory,True,False,False,False,False,False,False,False
+2025-05-30,2023-02-27,"erection of a single storey rear extension and first floor side extension to the dwelling house, following demolition of the existing extensions.",True,False,False,False,False,False,False,False
+2025-05-30,2023-06-09,conversion of loft to bedroom with gable wall and dormer windows to rear of dwelling.,False,True,False,False,False,False,False,True
+2025-05-30,2023-03-17,erection of one-and-a-half storey bungalow and creation of new driveway with vehicular access,False,False,False,True,False,False,False,False
+2025-05-30,2023-03-30,amended: erection of ground floor extension to front and rear plus demolition of existing chimney,True,False,False,False,False,False,False,False
+2025-05-30,2023-04-26,"application to vary condition 03 (approved plans) of planning application 22/00068/ful granted on 28.03.2022; 'proposed ground & first floor front extensions, renovation of existing front dormer windows, internal alterations & reconfiguration of existing room arrangements to improve services (without compliance with condition 3 of planning application.' - amended plans for reduction in size",True,True,True,False,False,False,False,False
+2025-05-30,2023-06-27,erection of a two storey extension to rear of dwelling and a single storey side extension above flat roof kitchen extension. erection of a double detached garage with utility room and new entrance to the highway.,True,False,False,False,False,False,False,False
+2025-05-30,2023-03-06,erection of a rear first floor level extension to the dwelling house and an extension to the existing rear dormer. plus an extension to existing front dormer.,True,True,False,False,False,False,False,False
+2025-05-30,2023-03-16,erection of a garden room following demolition of existing outbuilding.,False,False,False,False,False,False,False,False
+2025-05-30,2023-10-10,"installation of hard surfaced car park, with associated access following site clearance",False,False,False,False,False,False,False,False
+2025-05-30,2023-04-24,"erection of 2 storey extension to the rear and 2 storey extension to each side, following removal of conservatory, study and detached garage (without compliance with condition 02 of planning application 20/00887/ful granted on 18/05/2020)",True,False,False,False,False,False,False,False
+2025-05-30,2023-03-06,replacement of roof parapets,False,False,False,False,False,False,False,False
+2025-05-30,2023-03-21,display of internally illuminated and non-illuminated brand signage to replace existing brand signage,False,False,False,False,False,False,False,False
+2025-05-30,2023-03-16,erection of a timber framed shed/gymnasium building to rear of existing extension - retrospective,True,False,False,False,False,False,False,False
+2025-05-30,2023-03-14,consent to selectively remove on 140mm diameter branch and tip reduction pruning of up to 1m to suitable pruning points as approximately shown in annotated pictures on one holm oak (t1). the tree is subject to t25 of doncaster borough council tree preservation order (no.211) 1998 wadworth.,False,False,False,False,False,False,False,False
+2025-06-21,2024-11-01,outline application for the erection of 2 detached dwellings each with a detached garage on approx 0.181 ha of land following demolition of outbuilding.(approval being sought for access ),False,False,False,False,False,False,False,False
+2025-05-30,2023-03-28,erection of a 2 storey side and rear extension and raising of roof line of existing extension.,True,False,False,False,False,False,False,False
+2025-05-30,2023-03-29,"display of 3 internally illuminated 14,560mm wide x 3620mm high x 189mm deep flex face sign, full faced led, powdercoated white and 2 non-illuminated 1500mm wide x 3225mm high x 150mm deep freestanding totem sign, with printed detail",False,False,False,False,False,False,False,False
+2025-05-30,2023-03-23,erection of single storey living room extension in line with existing garage to the front of the dwelling,True,False,False,False,False,False,False,False
+2025-06-21,2024-01-05,erection of ancillary storage unit and associated works,False,False,False,False,False,False,False,False
+2025-05-30,2023-05-10,installation of 3 metal alley gates to restrict vehicular access to alleyways.,False,False,False,True,False,False,False,False
+2025-05-30,2023-07-17,erection of a new stable block and menage following the demolition of existing outbuildings,False,False,False,False,False,False,False,False
+2025-05-30,2023-08-24,proposed conversion of existing outbuilding into two 1-bedroom self-contained flats,False,False,False,False,False,False,False,True
+2025-05-30,2023-03-22,"erection of single storey side extension, ground floor rear extension and canopy roof across front of house (amended plans)",True,False,False,False,False,False,False,False
+2025-05-30,2023-03-30,erection of a single storey front extension (being resubmission of application 22/00482/ful granted on 14.04.2022) and erection of single storey side extension (retrospective),True,False,False,False,False,False,False,False
+2025-05-30,2023-03-14,consent to fell one sycamore (t1) that is within a1 of tickhill urban district council tree preservation order (no.1) 1962 tickhill.,False,False,False,False,False,False,False,False
+2025-05-30,2023-06-16,formation of a new permeable driveway/site entrance and electric gates to a residential property,False,False,False,True,False,False,False,False
+2025-05-30,2023-03-10,erection of single storey front extension and removal of the porch to be replaced with an oak entrance feature.,True,False,False,False,False,False,False,False
+2025-05-30,2023-03-10,erection of single storey detached double garage with attached store room to front of existing detached dwelling.,False,False,False,False,False,False,False,False
+2025-05-30,2023-03-15,erection of single storey rear extension following the demolition of existing rear conservatory and erection of a side first floor extension above existing attached garage with new roof.,True,False,False,False,False,False,False,False
+2025-05-30,2023-03-21,display of internally illuminated maxus fascia sign & double sided free standing pylon sign,False,False,False,False,False,False,False,False
+2025-05-30,2023-04-26,"outline application for residential development of up to 542 dwellings on approx. 20.9ha of land with associated public open space, parking, landscaping and infrastructure (approval being sought for access) without compliance with condition 18 of planning application 18/02592/3outm granted on 29/05/2019.",False,False,False,False,False,False,False,False
+2025-05-30,2023-05-04,installation of underground cable,False,False,False,False,False,False,False,False
+2025-05-30,2023-03-10,"erection of a single storey side extension to the dwelling house, following demolition of the existing garage. the proposed scheme to also include the replacement of the existing landing window to the side elevation. two roof lights to the rear roof slope of the side extension and the introduction of a log burner flue to the side elevation.",True,False,False,False,False,False,False,False
+2025-05-30,2023-03-30,"erection of single storey front and rear extensions, replacement of the roof structure, incorporating a loft conversion and an increase in roof height to the dwelling house with the installation of a rear elevation flat roof dormer window, velux roof lights to the front and both side elevations and pv panels to one side elevation.",True,True,False,False,True,False,False,True
+2025-05-30,2023-12-12,change of use from children's residential home (c2) to living accommodation for disabled adults linked to mercury college (sui generis) (amended description),False,False,False,False,False,False,False,True
+2025-05-30,2023-05-09,replacement of flat roof with pitched roof.,False,False,False,False,False,False,False,False
+2025-05-30,2023-04-03,installation of roof mounted solar pv panels,False,False,False,False,True,False,False,False
+2025-05-30,2023-04-11,erection of a storage building,False,False,False,False,False,False,False,False
+2025-05-30,2023-03-06,relocation of existing disabled parking space and installation of two rapid electric vehicle charging stations and associated parking spaces,False,False,False,True,False,False,True,False
+2025-05-30,2023-03-22,"display of painted shop name sign, rothwells fish & chips, on side of building to replace existing sign (retrospective)",False,False,False,False,False,False,False,False
+2025-05-30,2023-03-14,proposed change of existing flat roof to pitched roof and render finish to all external walls.,False,False,True,False,False,False,False,False
+2025-05-30,2023-06-16,"variation of condition 2 (approved drawings) to application16/01597/fulm granted on 02/11/2016 (amendments include addition of office area with windows in phase 2, reposition of pump house and sprinkler tanks, addition of photovoltaic (pvp panels on roof with associated battery storage positioned adjacent to sprinkler tanks and condenser unit positions indicated)",False,False,False,False,True,False,False,False
+2025-05-30,2023-08-15,"subdivision of ground floor single retail unit (use class e) into 2 x retail units (use class e), and associated external works including installation of external extraction flue chimney and works to shop frontage. roof extension to create first floor housing 2 x 1 bed and 1 x 2 bed units with associated external alterations",True,False,True,False,False,False,False,True
+2025-05-30,2023-05-30,erection of annex to the rear following demolition of existing outbuilding.,False,False,False,False,False,False,False,False
+2025-05-30,2023-03-14,erection of new electricity substation,False,False,False,False,False,False,False,False
+2025-05-30,2023-04-14,"amended: erection of two storey extension to side, porch to front and single storey extension to rear plus extension of existing drop kerb and hardstanding",True,False,False,False,False,False,False,False
+2025-05-30,2023-05-02,erection of a single storey rear extension to the dwelling,True,False,False,False,False,False,False,False
+2025-05-30,2023-06-13,"outline application for the erection of 5 commercial units (use class b1, b2 or b8) with associated parking and a bin store. (approval being sought for access, appearance, layout and scale - matters of landscaping reserved) (without compliance with condition 2 of planning application 19/02674/out - development carried out in accordance with approved plans).",False,False,False,False,False,False,False,False
+2025-05-30,2023-12-12,change of use from childrens residential home (c2) to living accommodation for disabled adults linked to mercury college (sui generis) (amended description),False,False,False,False,False,False,False,True
+2025-05-30,2023-04-03,erection of side/rear extension to bungalow following demolition of existing side/rear extension and rear conservatory,True,False,False,False,False,False,False,False
+2025-06-21,2024-04-16,erection of a single-storey rear extension and enlargement of the porch,True,False,False,False,False,False,False,False
+2025-05-30,2023-10-16,erection of a single storey and two-storey extension to the front; single storey extension to the rear and a two storey side extension.,True,False,False,False,False,False,False,False
+2025-05-30,2023-04-20,listed building consent for erection of replacement garden room.,False,False,False,False,False,False,False,False
+2025-05-30,2023-06-28,change of use of land to domestic curtilage and alterations to existing agricultural cart shed to create a domestic garden room/bar,False,False,True,False,False,False,False,True
+2025-05-30,2023-03-22,erection of a single storey mono pitched roof extension following the demolition of the existing conservatory to the rear and a porch to the front elevation of the dwelling,True,False,False,False,False,False,False,False
+2025-05-30,2023-04-19,erection of replacement garden room.,False,False,False,False,False,False,False,False
+2025-05-30,2023-04-25,display of new notice board for the library which has relocated into the pavilion.,False,False,False,False,False,False,False,False
+2025-05-30,2023-03-24,erection of a single storey pitched roof extension to the rear of dwelling and a detached pitched roof garage to the rear following the demolition of existing detached garage,True,False,False,False,False,False,False,False
+2025-05-30,2023-05-10,substitution of house types for plots 292-295 and detached garage added to plot 293.,False,False,False,False,False,False,False,False
+2025-05-30,2023-04-13,erection of a ground floor rear infill extension. erection of a flat roof first floor level rear extension and erection of a flat roof two storey side extension to a semi-detached dwelling house.,True,False,False,False,False,False,False,False
+2025-05-30,2023-06-28,change of use of 3 bedroom dwelling to two x one bedroom self contained flats (amended),False,False,False,False,False,False,False,True
+2025-05-30,2023-07-04,erection of two storey rear extension,True,False,False,False,False,False,False,False
+2025-05-30,2023-04-11,erection of rear extension and external alterations,True,False,True,False,False,False,False,False
+2025-05-30,2023-07-28,"erection of a pumping station, associated infrastructure, access road and hv diversion within phase 4 of development.",False,False,False,False,False,False,False,False
+2025-05-30,2023-03-23,installation of a storage container for athletics equipment,False,False,False,False,False,False,False,False
+2025-05-30,2023-03-15,demolition of existing single storey rear and side extension and erection of new 2 storey side and rear extension,True,False,False,False,False,False,False,False
+2025-05-30,2023-04-04,erection of single storey front extension and single storey rear and side extension,True,False,False,False,False,False,False,False
+2025-05-30,2023-03-27,conversion of stable to a 2-bedroom dwelling,False,False,False,False,False,False,False,True
+2025-05-30,2023-03-27,erection of a single storey outbuilding (garage and store).,False,False,False,False,False,False,False,False
+2025-05-30,2023-04-27,"proposed extensions to the side elevations of the existing dwelling, increasing the roof height, installing new materials on the dwelling facades, changing and inserting windows and doors (being a resubmission of 22/02348/ful refused 21.12.2022)",True,False,False,False,False,False,False,False
+2025-05-30,2023-07-06,"proposed agricultural barn and welfare building together with hardstanding, car parking and access track (amended plans) (without compliance with condition 2 of planning application 21/01932/ful granted on 31/03/2022 - (amended plans).",False,False,False,False,False,False,False,False
+2025-05-30,2023-04-18,"installation of 3 no. roof-lights to the second floor, replacement of 7 no. windows, replacement of 1 no. door with a window, and removal of external fire escape stairwell",False,False,False,False,False,False,False,False
+2025-05-30,2023-06-28,change of use to allow the running of a dog grooming business from a dog grooming pod (retrospective),False,False,False,False,False,False,False,True
+2025-05-30,2023-05-15,alterations to windows and new external finish to dwelling,False,False,True,False,False,False,False,False
+2025-05-30,2023-03-15,conversion of existing garage into a utility and shower room with a tiled roof.,False,False,False,False,False,False,False,True
+2025-06-21,2024-10-17,change of use of land for fishing use including construction of access track and parking area.,False,False,False,False,False,False,False,True
+2025-05-30,2023-03-20,"erection of a single storey rear extension, following the demolition of the existing rear extension.",True,False,False,False,False,False,False,False
+2025-05-30,2023-07-04,amended description and plans: installation of 18 pole mounted security cameras and associated works.,False,False,False,False,False,False,False,False
+2025-05-30,2023-04-04,erection of single storey front / side extension to form new 'lap lane' indoor swimming pool with associated plant room,True,False,False,False,False,False,False,False
+2025-05-30,2023-05-05,change of use of bingo hall (sui generis) to furniture shop (class e),False,False,False,False,False,False,False,True
+2025-05-30,2023-03-21,erection of a single storey rear extension and conversion of attached garage to a study of the dwelling house.,True,False,False,False,False,False,False,True
+2025-06-21,2024-04-02,application to remove condition 9 (ev charging) of planning permission 16/03186/remm granted on 20.12.2022.,False,False,False,False,False,False,False,False
+2025-05-30,2023-06-01,erection of timber posts and associated lighting and an external standalone bar (part retrospective),False,False,False,False,False,False,False,False
+2025-05-30,2023-04-14,erection of single storey wet room/store and porch,False,False,False,False,False,False,False,False
+2025-05-30,2023-03-28,"alterations to existing rear extension and rear infill extension, with the heightening of boundary wall and installation of a chimney flue.",True,False,True,False,False,False,False,False
+2025-05-30,2023-03-21,"erection of a two storey side/rear extension, erection of a ground floor rear extension and erection of a front canopy, following the demolition of the existing conservatory, kitchen extension, garage, store and shed.",True,False,False,False,False,False,False,False
+2025-05-30,2023-04-06,conversion of existing attached garage to living accommodation and removal of existing flat roof to garage and front porch and installation of a hipped roof,False,False,False,False,False,False,False,True
+2025-05-30,2023-03-14,"consent to fell and replace (with sequoiadendron giganteum) one southernmost cedar and tip prune adjacent cedar to provide for 3m property clearance; the trees being subject to g1 of doncaster borough council tree preservation order (no.104) 1992 77 bawtry road, bessacarr",False,False,False,False,False,False,False,False
+2025-05-30,2023-04-24,"erection of single storey side extension, replacement side porch, and demolition of existing wc.",True,False,False,False,False,False,False,False
+2025-06-21,2024-01-29,replacement of 1.2m boundary fence with 1.8m boundary fence plus erection of sliding gate (part-retrospective),False,False,False,False,False,False,False,False
+2025-05-30,2023-06-23,proposed new industrial unit (class b2) use,False,False,False,False,False,False,False,False
+2025-05-30,2023-03-22,erection of first floor extension above living room at front of house.,True,False,False,False,False,False,False,False
+2025-05-30,2023-05-26,conversion of detached pitched roof domestic outbuilding to form ancillary residential annex with associated external alterations,False,False,True,False,False,False,False,True
+2025-05-30,2023-04-18,redevelopment of castle cottage and conversion of the stables with single storey extension to form a new dwelling.,True,False,False,False,False,False,False,True
+2025-05-30,2023-03-24,"listed building consent for the removal of existing render, clean and re render front (already approved) north elevation and south elevation. kitchen extension will have render removed and paint work removed. the brickwork will be assessed and re rendered or painted.",True,False,True,False,False,False,False,False
+2025-05-30,2023-03-29,"erection of 7no dwellings, associated detached garages, access and associated works (being variation of condition 2 of planning application 21/01751/ful granted 17/03/2022 - remove the proposed detached garage block and reconfiguration of parking arrangements)",False,False,False,False,False,False,False,False
+2025-05-30,2023-04-11,insertion of new window at first floor level into existing building elevation.,False,False,False,False,False,False,False,False
+2025-05-30,2023-04-05,erection of first floor side extension together with ground floor rear extension,True,False,False,False,False,False,False,False
+2025-05-30,2023-03-28,erection of two storey side extension,True,False,False,False,False,False,False,False
+2025-05-30,2023-04-03,variation of condition 3 (delivery times) of planning application 13/00181/wcc granted 28/03/2013. (being variation of condition 3 of planning application 21/00165/ful granted 30/06/2021).,False,False,False,False,False,False,False,False
+2025-06-21,2024-07-19,"details of landscaping, being a matter reserved in outline application 17/02958/fulm, granted on 27.07.2018",False,False,False,False,False,False,False,False
+2025-05-30,2023-05-17,erection of two storey side extension. erection of 1st floor extension on top of the existing single storey flat roof extension. erection of single storey flat roof extension to the rear.,True,False,False,False,False,False,False,False
+2025-05-30,2023-04-13,"erection of first floor extension (being resubmission of application 21/02575/ful, refused on 14/03/2022)",True,False,False,False,False,False,False,False
+2025-05-30,2023-03-29,formation of rooms in roof space and installation of flat roof dormer window to rear.,False,True,False,False,False,False,False,False
+2025-05-30,2023-05-02,"erection of a single storey extension to rear and side of dwelling, including rendering entire property following the demolition of existing garage",True,False,True,False,False,False,False,False
+2025-05-30,2023-04-17,installation of 2 new customer information screens,False,False,False,False,False,False,False,False
+2025-05-30,2023-10-10,"variation of condition 2 (approved plans) of planning application 18/02264/ful granted 12/06/2019 (also amended by 20/01215/ful, granted on 12.06.2019) 'erection of dwelling and detached garage with living accommodation in the roof space, following demolition of existing barn plus part alterations/part replacement of boundary walls' (replace eaves course with red clay pantile)",False,False,True,False,False,False,False,False
+2025-05-30,2023-10-02,"consent to crown reduce (2m height; 1.5m laterally) one oak; the tree being subject to t1 of doncaster borough council tree preservation order (no.318) 2008 no.9 ivy house court, auckley",False,False,False,False,False,False,False,False
+2025-05-30,2023-03-06,listed building consent for internal alterations,False,False,True,False,False,False,False,False
+2025-05-30,2023-04-18,"erection of a single storey detached outbuilding, ancillary to the main residential dwelling, containing store and gym/bar",False,False,False,False,False,False,False,False
+2025-06-21,2024-05-20,installation of external insulation and render with brick cladding on porch and new porch roof with canopy- (retrospective),False,False,True,False,False,False,False,False
+2025-05-30,2023-04-03,"erection of a single storey rear extension, following demolition of the existing conservatory.",True,False,False,False,False,False,False,False
+2025-05-30,2023-04-03,erection of a 2 storey side extension with a pitched roof to match the existing.,True,False,False,False,False,False,False,False
+2025-05-30,2023-05-09,erection of detached garage to rear of dwelling,False,False,False,False,False,False,False,False
+2025-05-30,2023-04-06,change of use of residential dwelling to form store for existing shop,False,False,False,False,False,False,False,True
+2025-05-30,2023-05-03,change of use of the third floor of the former trades & labour club from sui generis to offices (use class e(g).,False,False,False,False,False,False,False,True
+2025-05-30,2023-08-31,"proposed external alterations to an existing warehouse unit including new car park entrance barriers and associated alterations to gate, 2no external canopies to level access dock doors, new secure pedestrian turnstiles and fence alterations to main entrance, new external pallet store, new external refuse storage enclosure and alterations to previously consented sprinkler tanks and pump house",False,False,True,False,False,False,False,False
+2025-05-30,2023-04-20,"erection of a rear and side extension, demolishing existing garage and rebuilding in its existing footprint. erection of a garden shed in brick",True,False,False,False,False,False,False,False
+2025-05-30,2023-03-14,"consent to crown clean and crown lift red horse chestnut (t1) to 5m over the drive and 4m over the garden, crown corsican pine (t2), crown clean (incl. removal of sucker growth) x2 limes (g3) and lime (t4); the trees being subject to doncaster rural district council tree preservation order (no.16) 1971 auckley",False,False,False,False,False,False,False,False
+2025-05-30,2023-05-11,erection of an extension to the side of the existing detached garage,True,False,False,False,False,False,False,False
+2025-05-30,2023-04-19,"erection of a rear single storey extension to adjoin existing unused garage/outbuilding to main dwelling house and associated external alterations, including replacement of flat roof with hipped roof",True,False,True,False,False,False,False,False
+2025-05-30,2023-04-20,amended - erection of a two storey side and a two storey rear extension and conversion of the loft to the dwelling house.,True,False,False,False,False,False,False,True
+2025-05-30,2023-05-02,raise height of roof for loft conversion and installation of roof lights.,False,True,False,False,False,False,False,True
+2025-05-30,2023-07-25,"erection of an off-site constructed changing places facility, which includes washing and changing facilities, to support the needs of the disabled, with associated landscape works.",False,False,False,False,False,False,False,False
+2025-05-30,2023-04-04,erection of a brick shed in the back garden (retrospective).,False,False,False,False,False,False,False,False
+2025-05-30,2023-08-21,change of use of vacant building to hairdressers salon,False,False,False,False,False,False,False,True
+2025-05-30,2023-04-11,erection of a single storey rear extension to dwelling and single storey extension to garage to create an office with enlargement of drive.,True,False,False,False,False,False,False,False
+2025-05-30,2023-05-26,erection of 2 detached houses & formation of new vehicular access following demolition of existing dwelling (amended design) (without compliance with conditions 2 & 3 of planning application 20/02736/ful granted on 29/01/2021),False,False,False,True,False,False,False,False
+2025-05-30,2023-04-27,"proposed temporary site compound to service st leger homes workforce as a site office, storage and welfare provision while carrying out external improvements to all stock managed by st leger homes within cantley",False,False,False,False,False,False,False,False
+2025-05-30,2023-08-15,installation of 1.5 mw chp plant and associated works including two accumulator tanks and a new transformer,False,False,False,False,False,False,False,False
+2025-05-30,2023-04-17,erection of single storey rear orangery extension and glazing to 2no arches and demolition of existing single storey element of property and removal of chimney above.,True,False,False,False,False,False,False,False
+2025-05-30,2023-07-07,erection of 2 storey and single storey extension to rear and a porch to the front of the property,True,False,False,False,False,False,False,False
+2025-05-30,2023-04-24,erection of a single storey rear extension following demolition of existing,True,False,False,False,False,False,False,False
+2025-05-30,2023-10-11,"amended - erection of a different flat roof over the new extension to that which was previously approved. to include the installation of an air conditioning unit (the location of which has been amended to the rear elevation of the main dwelling house, as per the amended plans dated 09.10.2023) and eaves overhang of 600mm to the built extension (retrospective). following a previous approval on the 14.06.2021 under planning reference number: 21/01111/ful.",True,False,False,False,False,False,False,False
+2025-05-30,2023-06-19,erection single storey extension to rear forming a bedroom and bathroom in materials to match existing.,True,False,False,False,False,False,False,False
+2025-05-30,2023-06-15,erection of a single and two storey rear extension to dwelling,True,False,False,False,False,False,False,False
+2025-05-30,2023-06-12,installation of new glazed frontage and double doors to existing entrance and re-grading of external area to provide level access to the public house.,False,False,False,False,False,False,False,False
+2025-05-30,2023-04-24,erection of a two storey side extension to replace existing single storey attached garage and two roof lights to the rear of the property,True,False,False,False,False,False,False,False
+2025-05-30,2023-12-12,change of use from children's residential home (c2) to living accommodation for disabled adults linked to mercury college (sui generis) (amended description),False,False,False,False,False,False,False,True
+2025-05-30,2023-04-11,display of large stainless steel lettering forming building name to top of parapet wall on 3 storey apartment building and small welcome sign at entrance door.,False,False,False,False,False,False,False,False
+2025-05-30,2023-04-26,erection of single storey pitched roof rear extension to replace an existing conservatory,True,False,False,False,False,False,False,False
+2025-05-30,2023-06-01,change of use of existing attached garage (class c3) to new salon class e including new window and door in place of existing garage door (retrospective),False,False,False,False,False,False,False,True
+2025-05-30,2023-04-17,"erection of 2 storey side and single storey rear extension including general alteration, render and replacement windows.",True,False,True,False,False,False,False,False
+2025-05-30,2023-05-05,erection of a new animal house and aviary to house new animal species in existing south american animal enclosure,False,False,False,False,False,False,False,False
+2025-05-30,2023-04-06,change of use of garage into a treatment room and external alterations to front facade (retrospective),False,False,True,False,False,False,False,True
+2025-05-30,2023-05-02,consent to fell and replace one multi-stemmed ash tree (t89). the tree is subject to t89 of doncaster borough council tree preservation order (no.65) 1994 arksey,False,False,False,False,False,False,False,False
+2025-05-30,2023-04-26,erection of a conservatory to the rear of the dwelling,False,False,False,False,False,False,False,False
+2025-05-30,2023-04-05,amended - display of a non-illuminated advertisement sign.,False,False,False,False,False,False,False,False
+2025-05-30,2023-08-01,amended - erection of a first floor level extension to the rear with a parapet wall feature.,True,False,False,False,False,False,False,False
+2025-05-30,2023-05-11,change of use of land from the existing vacant cafă©/office building to general industrial (use class b2) and storage (use class b8),False,False,False,False,False,False,False,True
+2025-05-30,2023-04-17,erection of a single storey extension to the rear and side of dwelling.,True,False,False,False,False,False,False,False
+2025-05-30,2023-04-18,"erection of a new single storey rear extension, following the demolition of the existing single storey rear (conservatory) extension.",True,False,False,False,False,False,False,False
+2025-05-30,2023-05-25,erection of outbuilding with solar panels to front elevation following demolition of existing outbuilding,False,False,False,False,True,False,False,False
+2025-05-30,2023-04-14,installation of two rapid electric vehicle charging stations within two existing parking bays and associated equipment.,False,False,False,False,False,False,True,False
+2025-05-30,2023-04-18,erection of a two-storey side and rear extension following demolition of existing garage and outbuildings.,True,False,False,False,False,False,False,False
+2025-05-30,2023-04-13,installation of two rapid electric vehicle charging stations within two existing parking bays and associated equipment,False,False,False,False,False,False,True,False
+2025-05-30,2023-11-09,consent to crown reduce one ash tree. the tree is subject to t9 doncaster borough council tree preservation order (no.302) 2009 tickhill west.,False,False,False,False,False,False,False,False
+2025-05-30,2023-04-18,erection of a detached garage to the side of the dwelling house.,False,False,False,False,False,False,False,False
+2025-05-30,2023-04-28,"erection of first floor extension to side above existing side extension, a brick store to the opposite side and a conservatory to the rear.",True,False,False,False,False,False,False,False
+2025-05-30,2023-10-16,"section 73 application to vary condition 1 (details) of planning application 17/01446/remm as well as amendments to previously approved house types and landscaping under conditions 1 (details), 3 (landscaping) and 6 (materials) of planning application 21/01438/remm.",False,False,False,False,False,False,False,False
+2025-05-30,2023-04-25,section 73 application to vary condition 2 of planning application 21/03427/ful - to include solar panels on the roof and associated roof form alterations and to update the access as approved under permission 22/02333/ful,False,False,True,False,True,False,False,False
+2025-05-30,2023-05-04,erection of a garage for storage,False,False,False,False,False,False,False,False
+2025-05-30,2023-04-13,erection of a front porch extension and a two storey side/rear extension (retrospective). following the previous planning approval on the 31.01.2022 under reference no: 21/03528/ful - the owner has changed the external material from brickwork to render to the side elevation of the side extension and to the rear elevation of the rear extension.,True,False,True,False,False,False,False,False
+2025-05-30,2023-10-16,raising of roof to garage building and conversion to two x 1 bed flats (being a resubmission of 22/02561/ful),False,False,False,False,False,False,False,True
+2025-05-30,2023-05-02,erection of a garden room.,False,False,False,False,False,False,False,False
+2025-05-30,2023-06-14,"conversion of single storey domestic outbuilding to ancillary residential annex, with retention of associated external alterations (retrospective).",False,False,True,False,False,False,False,True
+2025-05-30,2023-04-18,"amended - erection of a 2 storey rear extension, a loft conversion, which includes the raising of the roof height of the dwelling house. with the installation of 2 pitched roof dormer windows to the front and 2 flat roof dormer windows to the rear. erection of a garage extension to the side of the dwelling house. plus the installation of a new entrance and first floor windows to the front of the dwelling house.",True,True,False,False,False,False,False,True
+2025-05-30,2023-05-19,erection of a single storey infill extension to rear of dwelling and roof lights installed into existing extension roof,True,False,False,False,False,False,False,False
+2025-05-30,2023-05-02,"erection of a first floor extension, replacement of canopy with bay window roof and front door canopy, and proposed blocking up of one window on the side elevation of the building",True,False,False,False,False,False,False,False
+2025-05-30,2023-08-29,erection of a 2-storey side extension; single storey extension to rear and detached garage (being resubmission of 22/01085/ful).,True,False,False,False,False,False,False,False
+2025-05-30,2023-04-26,erection of two storey side extension (being resubmission of 22/01180/ful - to change the roof style from hipped roof to gable roof).,True,False,False,False,False,False,False,False
+2025-05-30,2023-05-31,erection of two storey side extension / part two and part single storey rear extension and proposed garden room.,True,False,False,False,False,False,False,False
+2025-05-30,2023-05-24,erection of a porch to front elevation,False,False,False,False,False,False,False,False
+2025-05-30,2023-06-12,display of free-standing advertising information unit featuring double-sided digital displays.,False,False,False,False,False,False,False,False
+2025-05-30,2023-05-16,display of free-standing advertising information unit featuring double-sided digital displays.,False,False,False,False,False,False,False,False
+2025-05-30,2023-05-12,display of free-standing advertising information unit featuring double-sided digital displays,False,False,False,False,False,False,False,False
+2025-06-21,2024-04-04,display of a free-standing internally illuminated advertising information unit featuring double-sided digital displays.,False,False,False,False,False,False,False,False
+2025-05-30,2023-05-12,display of free-standing advertising information unit featuring double-sided digital displays,False,False,False,False,False,False,False,False
+2025-05-30,2023-04-20,display of a free standing internally illuminated advertising information unit featuring double-sided digital displays.,False,False,False,False,False,False,False,False
+2025-05-30,2023-05-04,erection of conservatory,False,False,False,False,False,False,False,False
+2025-05-30,2023-06-07,erection of a first floor and two-storey rear extension.,True,False,False,False,False,False,False,False
+2025-05-30,2023-10-13,"erection of part single storey, part two-storey building to accommodate kennels, restaurant/bar, race control and associated facilities, following demolition of existing building",False,False,False,False,False,False,False,False
+2025-05-30,2023-04-21,"erection of a single storey rear extension, following the demolition of the existing conservatory.",True,False,False,False,False,False,False,False
+2025-05-30,2023-07-27,"change of use of former agricultural land to use as private garden at rear of nos. 2, 4, 6, 10, 16, 18, 20 and 22 bracken close, branton (retrospective)",False,False,False,False,False,False,False,True
+2025-05-30,2023-05-15,change of use of industrial unit to exercise and nutrition training facility/gym (use class e(d) including use of existing adjacent parking area.,False,False,False,False,False,False,False,True
+2025-05-30,2023-04-28,erection of a single storey rear extension following demolition of existing conservatory and rear extension.,True,False,False,False,False,False,False,False
+2025-05-30,2023-05-25,listed building consent for erection of outbuilding with solar panels to front elevation following demolition of existing outbuilding,False,False,False,False,True,False,False,False
+2025-05-30,2023-05-12,display of multiple internally and externally illuminated and non illuminated signs as well as non illuminated mini totem and non illuminated feather flags x 4,False,False,False,False,False,False,False,False
+2025-05-30,2023-11-16,alteration to rear of dwelling to change from pitch roof to flat roof (retrospective).,False,False,False,False,False,False,False,False
+2025-05-30,2023-04-25,erection of single storey side extension and porch to front.,True,False,False,False,False,False,False,False
+2025-05-30,2023-04-25,"erection of a pitched roof wooden shed/garage to the side of the current garage, with the intention in time of removing the current old rotten shed (which is currently located between the garage and the main dwelling house).",False,False,False,False,False,False,False,False
+2025-06-21,2024-02-26,conversion of three bedroom domestic property to form two self-contained flats including the erection of a rear single-storey extension.,True,False,False,False,False,False,False,True
+2025-05-30,2023-04-28,erection of a 2 storey rear extension and a porch to the front elevation,True,False,False,False,False,False,False,False
+2025-05-30,2023-06-12,section 73 application to vary condition 4 of planning permission 15/02975/fulm. 1. amendments to layout and appearance of southern wing. 2. resiting of gardeners cottage. 3. updating all conditions to 15/02975/fulm.,False,False,False,False,False,False,False,False
+2025-05-30,2023-05-04,outline application for the erection of a single dwelling on land to the rear of 21 st marys road (all matters reserved),False,False,False,False,False,False,False,False
+2025-05-30,2023-10-06,erection of part two storey part single storey scout building following demolition of the existing building,False,False,False,False,False,False,False,False
+2025-05-30,2023-05-11,erection of first floor pitched roof extension to rear,True,False,False,False,False,False,False,False
+2025-05-30,2023-06-29,"internal alterations to existing dwelling to include provision of accommodation above existing garage, replacement of windows and doors to dwelling and ev charging point to the side of the existing dwelling",False,False,True,False,False,False,True,False
+2025-05-30,2023-06-29,"internal alterations to existing dwelling to include provision of accommodation above existing garage, replacement of windows and doors to dwelling and ev charging point to the side of the existing dwelling",False,False,True,False,False,False,True,False
+2025-05-30,2023-04-25,erection of flat roof single storey side and rear extensions.,True,False,False,False,False,False,False,False
+2025-05-30,2023-06-12,erection of a four bedroom dwelling with associated double garage (this is a resubmission of previously approved application 20/00773/ful without any changes).,False,False,False,False,False,False,False,False
+2025-05-30,2023-04-25,erection of car windscreen repair facility (use class sui generis),False,False,False,False,False,False,False,False
+2025-05-30,2023-04-25,display of non-illuminated signage on the elevations of a proposed windscreen repair facility,False,False,False,False,False,False,False,False
+2025-05-30,2023-05-04,erection of single storey rear extension.,True,False,False,False,False,False,False,False
+2025-05-30,2023-04-25,erection of extension to the side and rear elevations at ground floor level.,True,False,False,False,False,False,False,False
+2025-05-30,2023-05-10,erection of 2 storey rear extension after first demolishing existing ground floor rear extension. erection of porch and w/c to front elevation and a 2 storey bay window extension to front elevation.,True,False,False,False,False,False,False,False
+2025-05-30,2023-05-11,erection of single storey extension to rear of detached dwelling including provision of obscure window to side elevation of existing dwelling,True,False,False,False,False,False,False,False
+2025-05-30,2023-07-27,erection of porch to the front to replace existing (retrospective),False,False,False,False,False,False,False,False
+2025-05-30,2023-07-17,erection of single storey extension to the rear,True,False,False,False,False,False,False,False
+2025-05-30,2023-05-16,"erection of a modular extension, comprising a ground floor operating theatre suite and first floor plant room. in addition, an infill extension is proposed to provide a platform lift in between the rehabilitation and rockingham wing, along with new additional car parking spaces.",True,False,False,True,False,False,False,False
+2025-05-30,2023-05-26,"proposed alterations to extend existing outside seating area including the addition of new lighting, heaters, speakers, floor coverings and seating following the demolition of single storey outbuilding",False,False,True,False,False,False,False,False
+2025-05-30,2023-05-02,"consent to fell and remove one grey poplar (t1). the tree is subject to g5 of doncaster borough council tree preservation order (no.210) 1997 moat house hotel, warmsworth",False,False,False,False,False,False,False,False
+2025-05-30,2023-05-10,amended - replacement of existing 1m high wooden fencing to 1.6m in height red brick wall (double brick width) with composite fence panelling to the front of the site. amended plans received on the 02/05/2023 show that the boundary wall is to be reduced in height to 900mm for a distance of 2.0m either side of the driveway access.,False,False,False,True,False,False,False,False
+2025-05-30,2023-04-25,erection of a first floor rear infill extension.,True,False,False,False,False,False,False,False
+2025-05-30,2023-09-11,"external alterations and conversion of ground floor, first and second floor from retail and office accommodation to 7 self contained residential units",False,False,True,False,False,False,False,True
+2025-05-30,2023-05-11,erection of two-storey rear extension,True,False,False,False,False,False,False,False
+2025-05-30,2023-05-16,erection of single storey changing and toilet facility and relocation of existing portacabin,False,False,False,False,False,False,False,False
+2025-05-30,2023-07-04,erection of extension,True,False,False,False,False,False,False,False
+2025-05-30,2023-05-04,erection of a single storey and 2 storey extension to rear with a first floor bay to front and porch with side extn at ground floor,True,False,False,False,False,False,False,False
+2025-05-30,2023-05-26,erection of attached garage to front elevation and convert existing garage into living room.,False,False,False,False,False,False,False,True
+2025-05-30,2023-04-27,erection of single storey side extension.,True,False,False,False,False,False,False,False
+2025-05-30,2023-05-25,"erection of part single part two storey rear extension, new bay window and front porch (being resubmission of 22/02590/ful refused 17.02.2023)",True,False,False,False,False,False,False,False
+2025-05-30,2023-09-05,"demolition of the existing railway cottage at manor farm, bessacarr to be replaced with a singular dwelling",False,False,False,False,False,False,False,False
+2025-05-30,2023-05-18,erection of extension to rear and loft conversion replacement roof (being resubmission of planning application 22/02109/ful granted 14.12.2022),True,True,False,False,False,False,False,True
+2025-05-30,2023-07-26,erection of single storey side and rear extension.,True,False,False,False,False,False,False,False
+2025-05-30,2023-05-02,erection of porch and canopy to front of property.,False,False,False,False,False,False,False,False
+2025-05-30,2023-05-24,"consent to fell and remove two (2) horse chestnut trees (t1 and t2). the trees are subject to g2 of doncaster borough council tree preservation order (no.252) 2002 ex-police station, castlegate, tickhill.",False,False,False,False,False,False,False,False
+2025-05-30,2023-05-15,erection of single storey pitched roof extension to the side and rear following demolition of existing conservatory and partial demolition of existing garage.,True,False,False,False,False,False,False,False
+2025-06-21,2024-02-15,erection of a temporary re-locatable building to be used as an office with associated staff welfare provision and the installation of 2.4m high fencing,False,False,False,False,False,False,False,False
+2025-05-30,2023-05-19,external alterations to front and rear elevations of unit6/6a,False,False,True,False,False,False,False,False
+2025-05-30,2023-08-03,extension to existing rail depot to provide ancillary offices and accommodation,True,False,False,False,False,False,False,False
+2025-05-30,2023-05-02,erection of ground floor extension to rear following demolition of conservatory.,True,False,False,False,False,False,False,False
+2025-05-30,2023-05-04,listed building consent for re-roofing of existing kitchen extension and replacement of concrete tiles with reclaimed slate tiles,True,False,False,False,False,False,False,False
+2025-05-30,2023-05-17,"erection of 3 detached 4-bed bungalows (with accommodation in the roofspace), following the demolition of outbuildings and salon",False,False,False,False,False,False,False,False
+2025-05-30,2023-06-06,amended - erection of a two storey side extension and the installation of 2 number roof lights to the rear elevation roof slope of the dwelling house.,True,False,False,False,False,False,False,False
+2025-05-30,2023-05-25,erection of stable block for equestrian use and construction of a concrete paddock area in front of the proposed stable block.,False,False,False,False,False,False,False,False
+2025-05-30,2023-11-30,substitution of house type of plot 136 from house type k to a pair of semi detached houses of house types c & c1.,False,False,False,False,False,False,False,False
+2025-05-30,2023-11-30,substitution of house type of plot 130 from house type k to a pair of semi detached houses of house type c.,False,False,False,False,False,False,False,False
+2025-05-30,2023-11-30,substitution of house type of plots 23 & 24 from types k & l to a pair of semi detached houses of type c and one detached house of type f.,False,False,False,False,False,False,False,False
+2025-05-30,2023-11-30,substitution of house type of plot 10 from house type k to house type c1.,False,False,False,False,False,False,False,False
+2025-05-30,2023-05-16,replacement of the existing white upvc door with a new sliding oak door on the front elevation and replacement of the existing dormer roofs with hipped roofs,False,True,False,False,True,False,False,False
+2025-05-30,2023-05-25,"erection of boundary wall and gates (retrospective) with alterations to reduce sections of wall to 0.90m and top with metal railings (being resubmission of 22/01326/ful, refused on 14/09/2022)",False,False,True,False,False,False,False,False
+2025-05-30,2023-06-05,erection of single storey rear extension and double storey side extension,True,False,False,False,False,False,False,False
+2025-05-30,2023-05-03,"erection of single storey rear extension, following demolition of conservatory.",True,False,False,False,False,False,False,False
+2025-05-30,2023-11-03,"conversion of roof from hipped to pitched to create rooms in roof space including installation of dormer windows to front and rear, as well as demolition of conservatory to the rear (being resubmission of application 22/01852/ful, refused on 27/10/22)",False,True,False,False,False,False,False,True
+2025-05-30,2023-06-07,"internal first floor alterations, formation of a catslide dormer and pitched roof over flat roof bathroom.",False,True,True,False,False,False,False,False
+2025-05-30,2023-06-07,"listed building consent for internal first floor alterations, formation of a catslide dormer and pitched roof over flat roof bathroom.",False,True,True,False,False,False,False,False
+2025-05-30,2023-07-05,erection of detached car port,False,False,False,False,False,False,False,False
+2025-05-30,2023-06-07,erection of detached single storey annexe.,False,False,False,False,False,False,False,False
+2025-05-30,2023-05-05,"erection of a rear single storey orangery extension upon the removal of the existing conservatory (phase 2), and erection of a rear/side extension to enclose under croft parking (phase 1).",True,False,False,False,False,False,False,False
+2025-05-30,2023-11-16,erection of 1 no. dwellinghouse on garden land and associated external works including creation of new site access following demolition of outbuilding,False,False,False,False,False,False,False,False
+2025-05-30,2023-05-04,erection of first floor extension to side of house above existing garage.,True,False,False,False,False,False,False,False
+2025-05-30,2023-05-23,proposed change of use of ground floor from retail unit (class e(a)) to retail unit (class e(b)) and drinking establishment (class sui generis),False,False,False,False,False,False,False,True
+2025-05-30,2023-06-06,"erection of ground floor extension with 1st floor balcony to the rear and 1st floor extension with hipped roof, including moving the side entrance doors forward to form internal lobby.",True,False,False,False,False,False,False,False
+2025-05-30,2023-06-08,"erection of foodstore with car parking, landscaping and associated works (without compliance of conditions 2, 4 & 5 of application reference number: 15/01398/fulm granted on 11/03/2016) (being variation of conditions 1 (approved plans) and 4 (landscaping scheme) of planning application 19/00117/fulm granted 19/06/2019) - (without compliance of conditions 1 (plans) & 4 (landscaping) of 22/01079/fulm granted on 22/07/2022)",False,False,False,False,False,False,False,False
+2025-06-21,2024-05-13,demolition of existing dwelling and outbuildings and construction of 3 detached dwellings including alterations to existing and creation of new vehicle access,False,False,True,False,False,False,False,False
+2025-05-30,2023-06-29,conversion of garage to garden room to include raising of garage roof and erection of rear extension plus installation of flue,True,False,False,False,False,False,False,True
+2025-05-30,2023-05-12,"formation of first floor to dwelling, together with erection of garage / store to rear, following the demolition of the existing garage. (being amendment to application granted under ref 21/03667/ful - small extension to first floor).",True,False,False,False,False,False,False,False
+2025-05-30,2023-07-28,installation of a en12566-3 certified sewage treatment plant to replace septic tank (retrospective).,False,False,False,False,False,False,False,False
+2025-05-30,2023-05-25,erection of single storey rear extension following demolition of conservatory,True,False,False,False,False,False,False,False
+2025-05-30,2023-05-31,erection of single storey extension with balcony,True,False,False,False,False,False,False,False
+2025-05-30,2023-05-05,erection of a 2 storey extension to the rear and a ground floor front porch extension.,True,False,False,False,False,False,False,False
+2025-05-30,2023-05-26,erection of 2 storey side extension and ground floor extension behind new side extension plus extension of existing drop kerb and widening of existing access.,True,False,False,False,False,False,False,False
+2025-05-30,2023-07-17,proposed geomorphological and ecological enhancement scheme including associated landscaping and excavation works within the floodplain between the river torne and the mother drain,False,False,False,False,False,False,False,False
+2025-05-30,2023-06-21,"installation of a miners memorial wheel including a concrete pad, half wheel and steel artwork as well as alterations to the existing fencing by removing 3 panels and moving them to the sides and rear of the memorial.",False,False,True,False,False,False,False,False
+2025-05-30,2023-06-01,"display of 10 x fascia signs, 4 x a0 aluminium poster frames, 1 x silver anodised aluminium owners plaque",False,False,False,False,False,False,False,False
+2025-05-30,2023-05-25,erection of a detached dwelling and demolition of a garage,False,False,False,False,False,False,False,False
+2025-05-30,2023-05-09,to add render to all elevations and wood panels in place of red brick. to alter the existing openings to the bungalow and to create a raised car parking space off road.,False,False,True,True,False,False,False,False
+2025-05-30,2023-10-19,change of use from the retail (use class e) to nails salon (use class sui generis),False,False,False,False,False,False,False,True
+2025-05-30,2023-08-01,"erection of a single storey rear and side extensions, front porch, detached garden room/gym and boundary fence (being resubmission of application refused under ref: 22/01928/ful on 30.01.2023)",True,False,False,False,False,False,False,False
+2025-05-30,2023-06-07,flue for log burner through roof (retrospective),False,False,False,False,False,False,False,False
+2025-05-30,2023-05-11,demolition of existing single storey rear extension and erection of new single storey rear extension,True,False,False,False,False,False,False,False
+2025-05-30,2023-06-07,display of non illuminated fixed signs.,False,False,False,False,False,False,False,False
+2025-05-30,2023-05-18,convert attached garage into living space with new window to front elevation. replace window on rear elevation with bifold door.,False,False,False,False,False,False,False,True
+2025-05-30,2023-05-30,erection of a two storey side extension.,True,False,False,False,False,False,False,False
+2025-05-30,2023-06-29,demolition of existing outbuilding and erection of small annexe building which will also include making good of existing limestone boundary wall where required.,False,False,False,False,False,False,False,False
+2025-05-30,2023-06-22,"proposed change of use from office (use class e) to drinking establishment with expanded food provision (sui generis) at the ground floor and 1 bedroom apartment (c3) at the first floor, with associated external alterations",False,False,True,False,False,False,False,True
+2025-05-30,2023-10-03,subdivision of first floor of existing dwelling to create a new one-bedroom self-contained apartment (c3) and retention of existing unauthorised top floor one-bedroom apartment (c3),False,False,False,False,False,False,False,True
+2025-05-30,2023-07-18,"development of 4 2-storey detached dwellings, with associated landscaping and site works (without compliance with condition 4 of planning application 20/01042/ful granted on 30/09/2020 (details of boundary walls to be approved))",False,False,False,False,False,False,False,False
+2025-05-30,2023-05-25,change of use from personal gym to studio space for work as a personal trainer for training/exercise sessions and group classes (retrospective),False,False,False,False,False,False,False,True
+2025-05-30,2023-10-13,change of use of retail unit (class e(a)) to restaurant with ancillary hot food takeaway (sui generis) (part retrospective),False,False,False,False,False,False,False,True
+2025-05-30,2023-06-05,display of internally illuminated ev 5m totem pole sign,False,False,False,False,False,False,False,False
+2025-05-30,2023-05-23,removal of existing garage and re-build with new side extension and internal alterations.,True,False,True,False,False,False,False,False
+2025-05-30,2023-06-12,formation of semi-permanent platform/ramp to the front garden of the property to provide wheelchair access,False,False,False,False,False,False,False,False
+2025-05-30,2023-05-19,erection of a single storey rear extension and a two storey side extension.,True,False,False,False,False,False,False,False
+2025-05-30,2023-06-19,"erection of side entrance porch and front extension link to garage, window alterations and application of render to the existing property plus installation of pv panels, log burner and chimney.",True,False,True,False,True,False,False,False
+2025-05-30,2023-07-05,"display of 1 fascia mounted banner sign - 550gsm fabric material. mechanically fixed to existing wall. max letter height 100mm. 1 post sign made from 3mm dibond (aluminium composite material), fixed to 2 metal poles mechanically fixed to existing wall. letters to be vinyl applied to face of sign; max letter height 100mm. *sign mirrored on opposite side*. window vinyl's as illustrated. - installed to inside face of existing windows. (retrospective)",False,False,False,False,False,False,False,False
+2025-05-30,2023-05-24,erection of a detached garage/gymnasium to the side of the dwelling house.,False,False,False,False,False,False,False,False
+2025-05-30,2023-07-14,"reconfiguration and extension of existing rail terminal facility at iport including areas for storage, associated parking, formation of vehicular access, and siting of ancillary structures.",True,False,False,True,False,False,False,False
+2025-06-21,2024-07-29,"erection of 1 building to provide 2 self-contained units of flexible accommodation (use class b2 and b8), car parking, access and associated works.",False,False,False,False,False,False,False,False
+2025-05-30,2023-07-27,replacement of windows and doors in timber,False,False,False,False,False,False,False,False
+2025-05-30,2023-05-15,erection of 2 storey side extension.,True,False,False,False,False,False,False,False
+2025-05-30,2023-06-19,"consent to crown reduce, sycamore trees along the northern boundary south side of trees by 2.5 meters, bringing the drip line of trees to approximately 2 meters from northern edge of lawn and crown sycamore trees to west of driveway; reduce eastern side of canopy back by 3 meters. all works with a maximum pruning wound size equal to or less than 50mm,. the trees are subject to g17 doncaster borough council tree preservation order (no.207) 1999 sprotbrough village.",False,False,False,True,False,False,False,False
+2025-05-30,2023-12-14,installation of an additional secure storage container to the rear of the telephone exchange.,False,False,False,False,False,False,False,False
+2025-05-30,2023-06-07,erection of single storey front extension and porch,True,False,False,False,False,False,False,False
+2025-05-30,2023-05-23,erection of an agricultural lean-to and installation of a biomass boiler,False,False,False,False,False,False,False,False
+2025-05-30,2023-06-05,erection of first floor rear extension over existing ground floor rear extension to two storey dwelling,True,False,False,False,False,False,False,False
+2025-05-30,2023-11-15,proposed use of former convent as 2no childrens care home (use class c2) including minor external alterations,False,False,True,False,False,False,False,False
+2025-05-30,2023-11-10,application to amend condition 2 (plans) of application 18/02483/ful (granted 11.12.2018): 'erection of 2 pairs of semi detached dwellings and 1 detached dwelling' ; (amended layout),False,False,False,False,False,False,False,False
+2025-05-30,2023-06-29,"erection of single storey rear extension, loft conversion including raising and alterations to the roof and erection of front lobby",True,True,True,False,False,False,False,True
+2025-05-30,2023-09-19,erection of a detached pergola to the front of the existing property,False,False,False,False,False,False,False,False
+2025-05-30,2023-07-27,demolition of existing building and erection of a replacement storage building for vehicle parts,False,False,False,False,False,False,False,False
+2025-05-30,2023-11-30,"conversion of existing building to form a single dwelling, including some external alterations and landscaping.",False,False,True,False,False,False,False,True
+2025-05-30,2023-05-26,erection of single storey extension to rear,True,False,False,False,False,False,False,False
+2025-05-30,2023-06-08,demolition of detached bungalow and construction of new detached dwelling,False,False,False,False,False,False,False,False
+2025-05-30,2023-06-12,erection of single storey extension to rear attached to side of existing rear extension,True,False,False,False,False,False,False,False
+2025-05-30,2023-06-20,erection of single storey extension to the rear of the property,True,False,False,False,False,False,False,False
+2025-05-30,2023-07-07,"erection of 1 no. two-storey modular building and 1 no. one-storey modular building and associated works, following demolition of 4 no. existing modular buildings",False,False,False,False,False,False,False,False
+2025-05-30,2023-06-12,erection of single storey side extension,True,False,False,False,False,False,False,False
+2025-05-30,2023-06-23,"construction of 4 self contained apartments and associated parking, in variation to those approved under 18/02859/fulm",False,False,False,False,False,False,False,False
+2025-05-30,2023-06-22,erection of two storey extension to side of semi detached dwelling,True,False,False,False,False,False,False,False
+2025-05-30,2023-05-16,erection of first floor side extension (being resubmission of planning application 23/00302/ful refused on 05.04.2023).,True,False,False,False,False,False,False,False
+2025-05-30,2023-08-17,change of use of the site from a fireplace manufacturing and sales unit to a car sales pitch,False,False,False,False,False,False,False,True
+2025-05-30,2023-06-13,erection of single storey extensions to side and rear.,True,False,False,False,False,False,False,False
+2025-05-30,2023-06-30,erection of single storey side and rear extensions to existing scout headquarters building,True,False,False,False,False,False,False,False
+2025-05-30,2023-05-26,"consent to selectively crown lift and crown thin/clean trees to provide clearance of the road, footpath and remove damaged branches, in addition to undertake soil remediation as described within arboricultural report (reference: awa4434) appendix 5 and arboricultural mitigation report (reference: awa5230). the trees are subject to t1, t2, t3, t4, t6, t7 and g1 of doncaster borough council tree preservation order (no.405) 2018 eastfield hall, moss road, askern, doncaster, dn60jz.",False,False,False,False,False,False,False,False
+2025-05-30,2023-06-19,erection of single storey rear extension,True,False,False,False,False,False,False,False
+2025-05-30,2023-06-22,installation of external disabled platform lift with associated external alterations to access arrangements,False,False,True,False,False,False,False,False
+2025-05-30,2023-07-12,a proposed change of use from a day nursery to 13 no 1 and 2 bed residential apartments. (a resubmission of application 22/02738/fulm),False,False,False,False,False,False,False,True
+2025-05-30,2023-09-21,amended - erection of a two storey rear extension with balcony and erection of a front porch.,True,False,False,False,False,False,False,False
+2025-06-21,2024-05-02,erection of one and a half storey extension and raising of existing roof to form dormer bungalow. installation of render to sides and rear of property.,True,True,True,False,False,False,False,False
+2025-05-30,2023-10-18,change of use from retail (class e) to adult gaming & amusement arcade (sui generis),False,False,False,False,False,False,False,True
+2025-05-30,2023-09-28,"section 73 application to vary condition 2 (approved plans) of planning application 20/00471/ful (to include an orangery on both plots), and to vary conditions 8, 9, 11, 12 and remove condition 13 to align the application with information submitted to discharge these conditions through 22/01607/cond",False,False,False,False,False,False,False,False
+2025-05-30,2023-05-26,existing conservatory to be refurbished and extended,False,False,False,False,False,False,False,False
+2025-05-30,2023-05-18,"erection of a two storey side extension and single storey porch (being resubmission of application 23/00273/ful, refused on 04/04/2023).",True,False,False,False,False,False,False,False
+2025-05-30,2023-05-18,erection of single storey extension to side of dwelling house to create a ground floor shower room.,True,False,False,False,False,False,False,False
+2025-05-30,2023-05-25,"erection of two storey extension to the rear and side and replacement conservatory, following demolition of existing single storey garage and adjacent conservatory.",True,False,False,False,False,False,False,False
+2025-05-30,2023-06-08,consent to crown clean and crown lift oak (t5) to 5.5m above ground level by removal of one scaffold branch growing north at 4m (100mm diameter wound) and two scaffold branches growing south at 4.5m (100mm diameter wounds); the tree being subject to t290 of doncaster borough council tree preservation order (no.64) 1991 bessacarr with cantley,False,False,False,False,False,False,False,False
+2025-05-30,2023-07-04,installation of an external air conditioning unit to rear,False,False,False,False,False,False,False,False
+2025-05-30,2023-12-08,application to vary conditions 3 (opening hours) and 4 (maximum number of children) of permission 21/00537/ful - to increase the operating hours to 8am to 5:30pm and to increase the capacity of the childminding business from 9 to 10 children,False,False,False,False,False,False,False,False
+2025-05-30,2023-06-21,erection of a two storey extension to side with associated internal alterations following demolition of existing joining garage,True,False,True,False,False,False,False,False
+2025-05-30,2023-06-15,section 73 application to vary condition 2 (approved plans) of planning application 11/02235/ful (granted on appeal 06/06/2012) - to change the orientation of the proposed church building,False,False,False,False,False,False,False,False
+2025-05-30,2023-09-06,erection of 2 ancillary day rooms,False,False,False,False,False,False,False,False
+2025-05-30,2023-06-12,"erection of a detached garage and revised access, retrospective application for retention of wall and single storey extensions with internal alterations (being resubmission of application 20/00508/ful granted 29.04.2020 & 22/01527/ful withdrawn on 26.04.2023)",True,False,True,False,False,False,False,False
+2025-06-21,2024-06-27,a planning application for the extraction of sand and gravel and restoration to woodland and agriculture (amendment) new document to consider to address ea and llfa concerns),False,False,False,False,False,False,False,False
+2025-05-30,2023-08-22,"details of layout, scale, appearance and landscaping for the erection of a detached dwelling and garage (being matters reserved in outline application 21/02403/out granted 10/01/2023)",False,False,False,False,False,False,False,False
+2025-05-30,2023-06-20,retention of totem signage at entrance to frenchgate car park on west laith gate.,False,False,False,False,False,False,False,False
+2025-06-21,2024-02-16,change of use from c3 (dwelling) to c1 (short term letting).,False,False,False,False,False,False,False,True
+2025-05-30,2023-07-10,installation of sun canopy 6m x 3m on front of building to replace existing (unauthorised) canopy,False,False,False,False,False,False,False,False
+2025-05-30,2023-08-02,change of use of existing ground floor apartment (use class c3) to commercial (use class e(e)) as an extension of existing adjacent ground floor commercial use.,True,False,False,False,False,False,False,True
+2025-05-30,2023-05-25,"erection of single storey extensions to the side and front (porch) to the semi-detached dwelling house, plus alterations.",True,False,True,False,False,False,False,False
+2025-05-30,2023-05-26,erection of single storey garden room/bin store to replace existing outbuilding,False,False,False,False,False,False,False,False
+2025-05-30,2023-08-01,display of a1 size free standing sign.,False,False,False,False,False,False,False,False
+2025-05-30,2023-07-10,"consent to selectively shorten three lateral branches and other minor laterals in the upper canopy on the eastern side of the canopy of one beech tree. the maximum pruning wounds will be approximately 35mm diameter. the tree is subject to g4 of doncaster borough council tree preservation order (no.52) 1989 bawtry hall, bawtry.",False,False,False,False,False,False,False,False
+2025-06-21,2024-06-27,"external alterations to an outbuilding, including an extension to the north of the building and the installation of a new roof",True,False,True,False,False,False,False,False
+2025-05-30,2023-05-25,erection of a flat roof single storey extension to the rear of a detached house.,True,False,False,False,False,False,False,False
+2025-05-30,2023-06-30,raising of roof height in connection with formation of rooms in roof space including installation of dormer windows to front and rear elevation. replace windows and render the existing dwelling,False,True,True,False,False,False,False,False
+2025-05-30,2023-06-15,section 73 application to vary condition 2 (approved plans) of planning application 21/02856/ful (to make alterations to the roof line and roof forms and to move the dwelling further into the rear of the plot and to retain the existing triple garage),False,False,True,False,False,False,False,False
+2025-06-21,2024-02-27,all-weather riding arena for private use only,False,False,False,False,False,False,False,False
+2025-05-30,2023-07-04,overlay the existing south block roof. propose to replace damaged sections of insulation and that all plant and pipework is to be raised by 150mm.,False,False,False,False,False,False,False,False
+2025-05-30,2023-07-28,erection of rear extension to house and extension of garage,True,False,False,False,False,False,False,False
+2025-05-30,2023-08-30,"the construction of 1 new dosing kiosk and 1 sequential batch reactor motor control centre (mcc) kiosk,",False,False,False,False,False,False,False,False
+2025-05-30,2023-07-28,"proposal to install 4x fascia sign, 1x projecting sign, 3x vinyl, 2x dibond signage",False,False,False,False,False,False,False,False
+2025-05-30,2023-06-23,"proposed installation of 4 car parking spaces, 1 disabled car parking space and the erection of a 2.4m high palisade fence.",False,False,False,True,False,False,False,False
+2025-05-30,2023-07-05,erection of single storey front and rear extensions and associated external works.,True,False,False,False,False,False,False,False
+2025-05-30,2023-08-22,"proposed removal of mono-pitch roof of the existing single storey north wing and replacement with a first floor extension, and installation of a dropped kerb along the site frontage",True,False,False,True,False,False,False,False
+2025-05-30,2023-10-02,replacement windows to front elevation within a conservation area.,False,False,True,False,False,False,False,False
+2025-05-30,2023-06-05,erection of a flat roof single storey extension to rear.,True,False,False,False,False,False,False,False
+2025-05-30,2023-08-21,"erection of stables & ancillary equestrian paraphernalia, adjacent enclosed paddock (for private use).",False,False,False,False,False,False,False,False
+2025-05-30,2023-11-17,replacement of existing windows & doors. installation of solar panels to garage roof.,False,False,False,False,True,False,False,False
+2025-05-30,2023-11-17,listed building consent for replacement of existing windows & doors and installation of solar panels to garage roof.,False,False,False,False,True,False,False,False
+2025-05-30,2023-06-07,"erection of a ground floor extension to the rear, following demolition of the existing conservatory.",True,False,False,False,False,False,False,False
+2025-05-30,2023-10-04,erection of detached single garage & conversion of existing integral garage into study,False,False,False,False,False,False,False,True
+2025-05-30,2023-06-26,erection of garden room and store within rear garden.,False,False,False,False,False,False,False,False
+2025-06-21,2024-05-16,demolition of the existing boathouse and erection of a two storey building and landscaping alterations including an expansion of the existing boat yard area,False,False,True,False,False,False,False,False
+2025-05-30,2023-07-14,erection of annexe in rear garden in place of existing garage and store,False,False,False,False,False,False,False,False
+2025-05-30,2023-10-20,erection of 2 storey side extension.,True,False,False,False,False,False,False,False
+2025-05-30,2023-06-29,"erection of part two storey rear extension with juliet balcony, part single storey rear extension, plus ground floor extension to the front",True,False,False,False,False,False,False,False
+2025-05-30,2023-06-09,"display of 2x fascia sign, 1x projecting sign, 5x vinyls, 1x dibond.",False,False,False,False,False,False,False,False
+2025-05-30,2023-06-29,application to determine if prior approval is required for a proposed change of use of an agricultural storage building to a residential dwelling (use class c3),False,False,False,False,False,False,False,True
+2025-05-30,2023-06-30,erection of first floor rear extension.,True,False,False,False,False,False,False,False
+2025-05-30,2023-06-19,erection of fencing to site boundary. retrospective.,False,False,False,False,False,False,False,False
+2025-05-30,2023-09-06,"details of the matters reserved as part of outline planning permission 17/02733/outm including appearance, landscaping, layout and scale for the erection of 8 industrial warehouse units.",False,False,False,False,False,False,False,False
+2025-05-30,2023-11-09,conversion and extension of former workshop to create a spa and restaurant,True,False,False,False,False,False,False,True
+2025-05-30,2023-09-18,retrospective application for the installation of a temporary overlay road bridge to support the existing road bridge structure for a period of 6 months.,False,False,False,False,False,False,False,False
+2025-05-30,2023-06-28,"formation of a dropped kerb outside 109, kirton lane, thorne, doncaster.",False,False,False,True,False,False,False,False
+2025-05-30,2023-06-28,erection of rear single story extension.,True,False,False,False,False,False,False,False
+2025-05-30,2023-07-27,"erection of two storey side & rear extension, and single storey side & rear extension",True,False,False,False,False,False,False,False
+2025-05-30,2023-06-30,erection of single storey rear extension following demolition of existing conservatory,True,False,False,False,False,False,False,False
+2025-05-30,2023-06-15,"erection of a 2 storey side/rear extension, a ground floor rear extension and a porch extension to the front elevation.",True,False,False,False,False,False,False,False
+2025-05-30,2023-06-28,change of use from a1 shop to 1 bedroom flat.,False,False,False,False,False,False,False,True
+2025-05-30,2023-08-18,consent to fell and replace 10 sycamore and one oak; the trees being subject to g55 of doncaster borough council tree preservation order (no.64) 1991 bessacarr with cantley,False,False,False,False,False,False,False,False
+2025-05-30,2023-06-28,"continued use of modular building as children's nursery - use class e(f) for 12 month temporary period (renewal of temporary permission granted under planning application 19/00068/4ful, resubmission of application: 23/00326/4ful, withdrawn on 6/4/2023).",False,False,False,False,False,False,False,False
+2025-05-30,2023-07-27,"erection of an extension to the front of 8 buildings, with the existing wall and door to be removed, to allow a single entrance for each building instead of a shared entrance",True,False,False,False,False,False,False,False
+2025-05-30,2023-06-27,erection of a rear extension and render rear elevation,True,False,True,False,False,False,False,False
+2025-05-30,2023-07-04,"erection of front single storey, two storey side and single storey rear extensions following demolition of existing garage.",True,False,False,False,False,False,False,False
+2025-05-30,2023-07-28,proposed part conversion of an existing double garage to create new bedroom and utility room.,False,False,False,False,False,False,False,True
+2025-05-30,2023-06-30,erection of single storey rear extension & flat roof gazebo to side,True,False,False,False,False,False,False,False
+2025-05-30,2023-09-12,outline application with some reserved matters (approval sought for access and layout) for a single storey bungalow,False,False,False,False,False,False,False,False
+2025-05-30,2023-08-16,erection of 2 storey side extension and ground floor front porch extension,True,False,False,False,False,False,False,False
+2025-05-30,2023-06-08,addition of rear and side extensions to existing bungalow.,True,False,False,False,False,False,False,False
+2025-05-30,2023-08-03,listed building consent for window replacement.,False,False,False,False,False,False,False,False
+2025-05-30,2023-07-07,notification to determine if prior approval is required for the change of use from commercial/retail (use class e) to 3 no. one and two bedroom flats,False,False,False,False,False,False,False,True
+2025-05-30,2023-06-30,removal of existing ground floor kitchen extension and replacing with new kitchen/bedroom ground floor extension.,True,False,False,False,False,False,False,False
+2025-05-30,2023-07-19,erection of outbuilding and boundary walls,False,False,False,False,False,False,False,False
+2025-06-21,2024-03-21,erection of detached outbuilding/garage following demolition of original garage (retrospective),False,False,False,False,False,False,False,False
+2025-05-30,2023-06-09,erection of a flat roof extension (home gym/office) to the existing outbuilding. erection of a flat roof detached store and retrospective planning permission for the existing outbuilding (being a resubmission of 22/01212/ful).,True,False,False,False,False,False,False,False
+2025-05-30,2023-07-12,proposed loft conversion to include rear dormer window and erection of single storey rear extension,True,True,False,False,False,False,False,True
+2025-05-30,2023-07-20,"conversion works to form 2 flats and convert loft to provide additional space, along with a rear dormer and single storey rear extension. (amended description)",True,True,False,False,False,False,False,True
+2025-05-30,2023-07-18,"change of use of disused mess hall into a new digital forensics laboratory, including external alterations to the existing building, and installation of car parking spaces",False,False,True,True,False,False,False,True
+2025-05-30,2023-10-06,erection of a new detached dwelling and boundary railings following the demolition of existing detached bungalow and outbuildings,False,False,False,False,False,False,False,False
+2025-05-30,2023-10-02,consent to crown reduce lower canopy back by 2 meters through northern aspect (40mm max pruning diameter) & 2.5 meters through mid/upper canopy (50mm max pruning diameter) on western aspect of one sycamore (t1). the tree is subject to g47 of doncaster borough council tree preservation order (no.207) 1999 sprotbrough village.,False,False,False,False,False,False,False,False
+2025-05-30,2023-06-23,"amended - erection of double garage/utility, porch and raised patio area, following demolition of existing garage. raising of roof height in connection with formation of rooms in roof space and installation of two pitched roof dormer windows to the rear elevation.",False,True,False,False,False,False,False,False
+2025-05-30,2023-09-11,"erection of 4 dwellings (being partial resubmission of previous permission 21/02765/rem, granted on 09.06.2022 - replacing plots 2 & 3 with 4 smaller dwellings - plot 1 in original position)",False,False,False,False,False,False,False,False
+2025-05-30,2023-06-23,erection of single storey rear extension and new boundary wall and fence.,True,False,False,False,False,False,False,False
+2025-05-30,2023-07-10,erection of single storey side extension.,True,False,False,False,False,False,False,False
+2025-05-30,2023-06-13,erection of two storey pitched roof extension to side/rear following demolition of existing garage (being resubmission of application 22/02100/ful - erection of two storey pitched roof extension to side/rear of semi detached house following demolition of existing garage - granted 14.02.2023),True,False,False,False,False,False,False,False
+2025-05-30,2023-07-05,listed building consent to install a new air conditioning condenser on platform 1,False,False,False,False,False,False,False,False
+2025-05-30,2023-07-11,erection of single story side extension.,True,False,False,False,False,False,False,False
+2025-05-30,2023-06-13,erection of single storey side extension.,True,False,False,False,False,False,False,False
+2025-05-30,2023-07-13,erection of single storey mono pitched rear extension following demolition of the existing extension,True,False,False,False,False,False,False,False
+2025-05-30,2023-06-30,erection of single storey side and rear extension.,True,False,False,False,False,False,False,False
+2025-05-30,2023-08-08,erection of ancillary detached garage and office building (c3 use) with attached canopy in rear garden following demolition of existing outbuilding,False,False,False,False,False,False,False,False
+2025-05-30,2023-11-27,erection of 2 storey rear extension.,True,False,False,False,False,False,False,False
+2025-05-30,2023-07-28,erection of two storey side extension with single storey rear and front extension attached (part-retrospective)..,True,False,False,False,False,False,False,False
+2025-05-30,2023-09-04,application for a change of use from an existing office to a medical/health service use.,False,False,False,False,False,False,False,True
+2025-05-30,2023-07-12,listed building consent to install rainwater goods to gable,False,False,False,False,False,False,False,False
+2025-05-30,2023-10-27,"internal structural alterations, a roof replacement and new rear windows, and erection of a new single storey rear extension. demolition of existing garage outbuilding and erection of new garden store room and car port in the rear garden.",True,False,True,False,False,False,False,False
+2025-05-30,2023-10-27,"listed building consent for internal structural alterations, a roof replacement and new rear windows, and erection of a new single storey rear extension. demolition of existing garage outbuilding and erection of new garden store room and car port in the rear garden.",True,False,True,False,False,False,False,False
+2025-05-30,2023-07-24,erection of first floor side extension above existing structure.,True,False,False,False,False,False,False,False
+2025-05-30,2023-10-10,amended description and plans: retrospective change of use of upper floors to create 2x 1 bedroom flats including erection of outdoor staircase and proposed associated alterations to the exterior.,False,False,True,False,False,False,False,True
+2025-05-30,2023-08-14,"erection of detached single storey day care nursery and associated landscaping (being resubmission of application 22/02336/ful, refused on 24.02.2023)",False,False,False,False,False,False,False,False
+2025-05-30,2023-06-13,erection of a rear ground floor (infill) extension.,True,False,False,False,False,False,False,False
+2025-06-21,2024-09-04,erection of agricultural workers dwelling,False,False,False,False,False,False,False,False
+2025-05-30,2023-06-12,consent to crown thin by 20% and reshape branch terminals of one whitebeam; the tree being subject to t5 of doncaster borough council tree preservation order (no.64) 1991 bessacarr with cantley,False,False,False,False,False,False,False,False
+2025-05-30,2023-07-17,"notification to determine if prior approval is required for the conversion of part of an existing retail unit into a flat, retaining the ground floor as a retail unit",False,False,False,False,False,False,False,True
+2025-06-21,2024-05-02,erection of 5 dwellings following demolition of existing public house (part retrospective) (updated drainage info),False,False,False,False,False,False,False,False
+2025-05-30,2023-06-21,change of use from a dwelling (use class c3) to a 4-bedroom hmo (use class c4),False,False,False,False,False,False,False,True
+2025-05-30,2023-08-07,proposed alterations to existing garage to facilitate the running of a dog grooming business.,False,False,True,False,False,False,False,False
+2025-05-30,2023-07-12,"erection of single storey extension to front corner, new doors and render side elevation.",True,False,True,False,False,False,False,False
+2025-05-30,2023-09-14,"alterations to car park to install ev chargers and associated infrastructure to include substation, lv panels, hp cabinets and lighting",False,False,True,False,False,False,True,False
+2025-05-30,2023-06-12,"consent to fell one pine; the tree being within w1 of doncaster borough council tree preservation order (no.68) 1990 off stripe road, rossington",False,False,False,False,False,False,False,False
+2025-05-30,2023-09-05,removal of old timber windows and doors and replacement with new upvc.,False,False,False,False,True,False,False,False
+2025-05-30,2023-09-15,"alterations to basement, installation of solar panels and refurbishment of the existing structure over the fire escape stair, railings and rebuilding with associated works.",False,False,True,False,True,False,False,False
+2025-05-30,2023-09-15,"alterations to basement, internal alterations, installation of solar panels and refurbishment of the existing structure over the fire escape stair, railings and rebuilding with associated works.",False,False,True,False,True,False,False,False
+2025-05-30,2023-08-03,replacement detached dormer bungalow with detached garage,False,True,False,False,False,False,False,False
+2025-05-30,2023-10-11,change of use from class a3 and class e to sui generis for indian restaurant and takeaway.,False,False,False,False,False,False,False,True
+2025-05-30,2023-06-19,"erection of a two storey side and rear extension following the demolition of the existing rear extension, as well as rendering to dwelling in sand colour. (being resubmission of application 23/00303/ful granted on 17/05/23.)",True,False,True,False,False,False,False,False
+2025-05-30,2023-10-13,change of use of existing building and site from use class b2 to metal recycling and treatment plant with associated waste storage (use class sui generis).,False,False,False,False,False,False,False,True
+2025-05-30,2023-08-22,change of use of existing single storey detached building from office to a 1 bedroom residential annexe and associated external alterations (retrospective),False,False,True,False,False,False,False,True
+2025-05-30,2023-07-05,"install 7x fascia sign, 1x projecting sign, 3x dibond panel & 3x graphic vinyl.",False,False,False,False,False,False,False,False
+2025-05-30,2023-07-12,installation of dropped kerb with associated hard standing for off-street parking and altered boundary treatment (retrospective).,False,False,False,True,False,False,False,False
+2025-05-30,2023-08-22,"convert existing building containing 2 flats to house three flats including conversion of basement for storage and construction of dormer (being resubmission of application 23/00560/ful, refused on 10.05.23).",False,True,False,False,False,False,False,True
+2025-05-30,2023-09-04,erection of rear flat roof extension to the ground floor shop and first floor extension to existing residential flat.,True,False,False,False,False,False,False,False
+2025-05-30,2023-08-10,erection of two dwellings (being resubmission of 22/02460/ful refused on 07.03.2023),False,False,False,False,False,False,False,False
+2025-05-30,2023-09-01,erection of extension to existing storage units to create 3 additional units (retrospective),True,False,False,False,False,False,False,False
+2025-05-30,2023-07-11,erection of 16mw battery storage facility,False,False,False,False,False,False,False,False
+2025-05-30,2023-07-11,change of use of single dwelling to 2 flats,False,False,False,False,False,False,False,True
+2025-05-30,2023-07-18,erection of a front extension and installation of a new roof in connection with conversion of garage to living accommodation,True,False,False,False,False,False,False,True
+2025-05-30,2023-09-13,installation of external external cladding to front and rear of the property,False,False,True,False,False,False,False,False
+2025-05-30,2023-10-13,erection of single-storey extension to the rear following demolition of existing conservatory and installation of flat roof dormer window to rear in connection with formation of rooms in roof space,True,True,False,False,False,False,False,False
+2025-05-30,2023-11-02,removal of rooflights and the installation of dormer windows to the front and rear elevations.,False,True,False,False,False,False,False,False
+2025-06-21,2024-03-12,"erection of a single storey rear extension, roof alteration to existing lobby annex and refurbishment of existing bungalow. also external works to include new permeable driveway, new rear patio and replacement of boundary fencing",True,False,True,True,False,False,False,False
+2025-05-30,2023-07-14,amended - erection of a 3.0m rear projection first floor extension (with green roof) above the existing single storey extension to the rear. the addition and alteration of windows to front and rear elevations and the installation of an 80 cm wide pedestrian gate and a 4m wide auto gate to the existing front 1.2m high boundary fence/treatment.,True,False,False,False,False,False,False,False
+2025-05-30,2023-09-21,formation of a dropped kerb to allow access to and from the hard drive at the front of the property onto melton mill lane (retrospectively).,False,False,False,True,False,False,False,False
+2025-05-30,2023-06-29,erection of single storey rear extension and first floor front extension.,True,False,False,False,False,False,False,False
+2025-05-30,2023-08-03,installation of drop kerb and formation of hard standing for private parking (retrospective),False,False,False,False,False,False,False,False
+2025-05-30,2023-08-31,erection of an external cold room and installation of external plant,False,False,False,False,False,False,False,False
+2025-05-30,2023-11-23,"details of appearance, landscaping, layout and scale for 382 residential dwellings being matters reserved in outline application 12/00188/outm, granted on 27/10/2017 (being variation of condition 1 of application 20/01421/remm to change the house type from c2 to c for plots 1, 2, 26, 27, 34, 35, 37, 38, 66, 67, 98, 99, 118, 119, 127, 128, 132 and 133).",False,False,False,False,False,False,False,False
+2025-05-30,2023-07-12,retention of 2 existing signs on building facade as previous approval 17/00330-adv (time limited).,False,False,False,False,False,False,False,False
+2025-05-30,2023-07-05,changing the existing external material of all faces of the property from buff brick to african ivory render.,False,False,True,False,False,False,False,False
+2025-05-30,2023-07-25,erection of illuminated signage at main entrance and newly created window bed to have signage treatment. including illuminated signage at high level on cladding panels.,False,False,True,False,False,False,False,False
+2025-05-30,2023-07-27,proposed extension to the existing car park and alterations to the existing car park,True,False,True,False,False,False,False,False
